@@ -1,0 +1,64 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Generated data files ──────────────────────────────────────────────────────
+# Regenerate with: python -m src.data_loader
+data/raw_people.csv
+data/training_pairs.csv
+
+# ── Trained model artifacts ───────────────────────────────────────────────────
+# Regenerate with: python -m src.train
+models/svm_model.pkl
+models/adversarial_results.csv
+
+# Keep training_metadata.json — it documents what the model was trained on
+# and is small enough to version alongside the code.
+# models/training_metadata.json  ← intentionally NOT ignored
+
+# ── Prediction logs ───────────────────────────────────────────────────────────
+# Runtime-generated; can contain PII from real predictions
+logs/predictions.jsonl
+
+# ── Jupyter notebooks ─────────────────────────────────────────────────────────
+notebooks/.ipynb_checkpoints/
+*.ipynb
+
+# ── macOS system files ────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# ── IDE and editor files ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Claude Code local settings ────────────────────────────────────────────────
+.claude/
+
+# ── Environment variables ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Build / dist artifacts ────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/

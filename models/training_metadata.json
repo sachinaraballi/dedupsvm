@@ -1,0 +1,72 @@
+{
+  "trained_at": "2026-05-02T23:17:15.208006+00:00",
+  "dataset": "FEBRL4 (recordlinkage package)",
+  "n_train": 18538,
+  "n_val": 6180,
+  "n_test": 6180,
+  "n_features": 15,
+  "feature_names": [
+    "name_jaro_winkler",
+    "name_levenshtein",
+    "name_token_sort",
+    "dob_exact",
+    "dob_year_match",
+    "dob_levenshtein",
+    "addr_jaro_winkler",
+    "addr_levenshtein",
+    "addr_token_sort",
+    "name_missing_either",
+    "dob_missing_either",
+    "addr_missing_either",
+    "name_addr_avg",
+    "max_field_sim",
+    "min_field_sim"
+  ],
+  "class_imbalance": "25898:5000",
+  "svm_params": {
+    "C": 0.01,
+    "break_ties": false,
+    "cache_size": 500,
+    "class_weight": "balanced",
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "linear",
+    "max_iter": -1,
+    "probability": true,
+    "random_state": 42,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "threshold": 0.34892353195943543,
+  "val_metrics": {
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "f1": 1.0,
+    "tp": 1000,
+    "tn": 5180,
+    "fp": 0,
+    "fn": 0
+  },
+  "test_metrics": {
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "f1": 1.0,
+    "tp": 1000,
+    "tn": 5180,
+    "fp": 0,
+    "fn": 0
+  },
+  "adversarial_metrics": {
+    "roc_auc": 0.8315,
+    "pr_auc": 0.9025,
+    "f1": 0.8539,
+    "tp": 900,
+    "tn": 292,
+    "fp": 308,
+    "fn": 0
+  },
+  "adversarial_note": "Adversarial cases are outside the FEBRL4 distribution. Accuracy here reflects real-world robustness, not benchmark performance."
+}
